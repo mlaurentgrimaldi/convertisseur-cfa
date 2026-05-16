@@ -19,13 +19,15 @@ body{
   display:flex;
   justify-content:center;
   align-items:center;
+
+  /* Drapeau du Cameroun vertical */
   background: linear-gradient(
-    180deg,
+    90deg,
     #007a3d 0%,
-    #007a3d 33%,
-    #ce1126 33%,
-    #ce1126 66%,
-    #fcd116 66%,
+    #007a3d 33.33%,
+    #ce1126 33.33%,
+    #ce1126 66.66%,
+    #fcd116 66.66%,
     #fcd116 100%
   );
 }
@@ -80,13 +82,17 @@ button{
   font-weight:600;
   color:white;
   cursor:pointer;
+
   background: rgba(255,255,255,0.20);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+
   border:1px solid rgba(255,255,255,0.3);
+
   box-shadow:
     inset 0 1px 1px rgba(255,255,255,0.4),
     0 4px 12px rgba(0,0,0,0.2);
+
   transition:0.2s;
 }
 
